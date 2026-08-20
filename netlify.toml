@@ -1,5 +1,5 @@
 ﻿# =====================================================
-# Netlify Configuration for manish-javadeveloper.netlify.app
+# Netlify Configuration for manish-java-developer.vercel.app
 # =====================================================
 
 [build]
@@ -111,8 +111,8 @@
 
 # Force HTTPS (Netlify handles this automatically, but explicit is good)
 [[redirects]]
-  from = "http://manish-javadeveloper.netlify.app/*"
-  to = "https://manish-javadeveloper.netlify.app/:splat"
+  from = "http://manish-java-developer.vercel.app/*"
+  to = "https://manish-java-developer.vercel.app/:splat"
   status = 301
   force = true
 
