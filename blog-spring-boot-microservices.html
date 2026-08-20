@@ -1,0 +1,231 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spring Boot Microservices Architecture Tutorial (2026 Guide) | Manish Kumar</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Complete step-by-step guide to building Spring Boot Microservices with Spring Cloud, Eureka Service Discovery, Spring Cloud Gateway, and Docker by Manish Kumar.">
+  <meta name="keywords" content="spring boot microservices tutorial, spring cloud eureka discovery, spring cloud gateway tutorial, microservices architecture java, spring boot microservices interview questions, manish kumar java full stack developer">
+  <meta name="author" content="Manish Kumar">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <!-- Search Engine Verification -->
+  <meta name="google-site-verification" content="lgji_Ykp2ayvq9uxiQMLZUhdX9gpNxMku6K_6NQhhkA">
+  <meta name="msvalidate.01" content="889950D3507B5F364272A693096B86E5">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html">
+
+  <!-- Hreflang Tags -->
+  <link rel="alternate" hreflang="en" href="https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html">
+  <link rel="alternate" hreflang="hi" href="https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html">
+  <link rel="alternate" hreflang="x-default" href="https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html">
+
+  <!-- OpenGraph Meta Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Spring Boot Microservices Architecture Tutorial (2026 Guide)">
+  <meta property="og:description" content="Learn how to architect, develop, and deploy production-ready Java Spring Boot microservices.">
+  <meta property="og:url" content="https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html">
+  <meta property="og:site_name" content="Manish Kumar Developer Portfolio & Tech Blog">
+  <meta property="og:image" content="https://manish-javadeveloper.netlify.app/me.jpg">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spring Boot Microservices Architecture Guide">
+  <meta name="twitter:description" content="Comprehensive guide to Spring Boot Microservices by Manish Kumar.">
+  <meta name="twitter:image" content="https://manish-javadeveloper.netlify.app/me.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD Structured Data (TechArticle + HowTo + FAQPage + Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html#article",
+        "headline": "Spring Boot Microservices Architecture Tutorial (2026 Guide)",
+        "description": "Comprehensive tutorial on building scalable microservices using Java Spring Boot, Spring Cloud Eureka, and API Gateways.",
+        "url": "https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html",
+        "author": {
+          "@type": "Person",
+          "@id": "https://manish-javadeveloper.netlify.app/#person",
+          "name": "Manish Kumar",
+          "jobTitle": "Java Full Stack Developer & DevOps Engineer",
+          "url": "https://manish-javadeveloper.netlify.app/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Manish Kumar"
+        },
+        "datePublished": "2026-07-27",
+        "dateModified": "2026-07-27"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Service Discovery in Spring Boot Microservices?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Service Discovery (such as Netflix Eureka) allows microservices to dynamically locate each other on a network without hardcoding IP addresses." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why use an API Gateway in Microservices?",
+            "acceptedAnswer": { "@type": "Answer", "text": "An API Gateway acts as a single entry point for client requests, handling routing, security, rate limiting, and load balancing across all underlying microservices." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body { background: #08080a; color: #fff; font-family: 'Outfit', sans-serif; margin: 0; padding: 0; line-height: 1.8; }
+    .article-hero { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); padding: 130px 40px 60px; text-align: center; border-bottom: 2px solid #ff6a00; }
+    .article-hero h1 { font-size: 2.7rem; margin-bottom: 16px; background: linear-gradient(135deg, #ff6a00, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .article-hero p { color: #cbd5e1; font-size: 1.15rem; max-width: 780px; margin: 0 auto 24px; }
+    .article-content { max-width: 880px; margin: 50px auto; padding: 0 30px; }
+    .code-block { background: #09090d; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 20px; font-family: monospace; font-size: 0.9rem; color: #38bdf8; overflow-x: auto; margin: 20px 0; white-space: pre; }
+    .concept-card { background: #111118; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 28px; margin-bottom: 30px; border-left: 4px solid #ff6a00; }
+    .concept-card h3 { color: #ff9a56; margin-top: 0; font-size: 1.3rem; }
+    .faq-box { background: #161622; border-radius: 16px; padding: 30px; margin-top: 50px; border: 1px solid rgba(255,106,0,0.3); }
+    .author-banner { display: flex; align-items: center; gap: 20px; background: rgba(27,27,34,0.9); border: 1px solid rgba(255,106,0,0.3); border-radius: 20px; padding: 24px 30px; margin-top: 50px; }
+    .author-banner img { width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 2px solid #ff6a00; }
+  </style>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">MANISH<span> KUMAR</span></a>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="blog-java-fullstack.html" class="nav-link">Java Blog</a></li>
+          <li><a href="blog-spring-boot-microservices.html" class="nav-link active">Microservices</a></li>
+          <li><a href="java-programs-library.html" class="nav-link">Java Library</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="index.html" class="btn btn-primary nav-btn"><i class="fa-solid fa-user"></i> Developer Portfolio</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="article-hero">
+    <span class="section-tag" style="background: rgba(255,106,0,0.15); color: #ff6a00; padding: 6px 16px; border-radius: 20px; font-weight: 700; font-size: 0.85rem;">☕ Java &amp; Spring Cloud 2026</span>
+    <h1>Spring Boot Microservices Architecture Guide</h1>
+    <p>Master the design and implementation of enterprise-grade Java Spring Boot microservices using Eureka Discovery, Spring Cloud Gateway, Feign Clients, and Docker containerization.</p>
+  </div>
+
+  <main class="article-content">
+    <div class="concept-card">
+      <h3><i class="fa-solid fa-layer-group"></i> 1. What is Monolithic vs Microservices Architecture?</h3>
+      <p>
+        In traditional <strong>Monolithic Applications</strong>, all business logic, database connections, user interfaces, and background tasks reside within a single codebase. While simple for small projects, monoliths become difficult to scale and maintain as teams grow.
+      </p>
+      <p>
+        <strong>Microservices Architecture</strong> decomposes a large system into autonomous, loosely coupled services (e.g., <em>User Service</em>, <em>Order Service</em>, <em>Payment Service</em>). Each microservice has its own dedicated database schema, communicates via lightweight REST/gRPC protocols, and can be deployed independently.
+      </p>
+    </div>
+
+    <h2 style="color: #fff; font-size: 1.8rem; margin: 40px 0 20px;"><i class="fa-solid fa-cubes" style="color: #ff6a00;"></i> 2. Core Components of Spring Cloud Microservices</h2>
+
+    <div class="concept-card">
+      <h3>A. Service Discovery (Spring Cloud Netflix Eureka)</h3>
+      <p>
+        Instead of hardcoding microservice IP addresses, services register themselves with <strong>Eureka Naming Server</strong>. Other services query Eureka to dynamically discover target instances.
+      </p>
+      <div class="code-block">
+// Eureka Server Application Annotation
+@SpringBootApplication
+@EnableEurekaServer
+public class ServiceRegistryApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(ServiceRegistryApplication.class, args);
+    }
+}
+      </div>
+    </div>
+
+    <div class="concept-card">
+      <h3>B. API Gateway (Spring Cloud Gateway)</h3>
+      <p>
+        Acts as the central entry point for external mobile and web clients. It handles authentication tokens (JWT), routing, rate limiting, and CORS headers across all backend microservices.
+      </p>
+      <div class="code-block">
+# application.yml Configuration for API Gateway
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: user-service
+          uri: lb://USER-SERVICE
+          predicates:
+            - Path=/api/users/**
+        - id: order-service
+          uri: lb://ORDER-SERVICE
+          predicates:
+            - Path=/api/orders/**
+      </div>
+    </div>
+
+    <div class="concept-card">
+      <h3>C. Inter-Service Communication (OpenFeign)</h3>
+      <p>
+        Declarative REST client for Java Spring Boot. Feign allows microservices to invoke endpoints of other microservices using simple interface definitions.
+      </p>
+      <div class="code-block">
+@FeignClient(name = "PAYMENT-SERVICE")
+public interface PaymentClient {
+    @PostMapping("/api/payments/process")
+    PaymentResponse processPayment(@RequestBody PaymentRequest request);
+}
+      </div>
+    </div>
+
+    <!-- FAQ Box -->
+    <div class="faq-box">
+      <h2 style="color: #ff6a00; margin-top: 0; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 12px;"><i class="fa-solid fa-circle-question"></i> Microservices FAQ</h2>
+      <p style="color: #ff9a56; font-weight: 600; margin-bottom: 4px;">Q1. How do microservices handle database transactions across multiple services?</p>
+      <p style="color: #cbd5e1; margin-bottom: 20px;">Microservices use the <strong>Saga Pattern</strong> (Choreography or Orchestration) or Event-Driven Architecture (Apache Kafka) to ensure eventual consistency without two-phase commit locks.</p>
+
+      <p style="color: #ff9a56; font-weight: 600; margin-bottom: 4px;">Q2. How to implement Fault Tolerance in Spring Boot?</p>
+      <p style="color: #cbd5e1; margin-bottom: 0;">Use <strong>Resilience4j</strong> Circuit Breaker to prevent cascading failures when a downstream microservice experiences downtime.</p>
+    </div>
+
+    <!-- Author Banner -->
+    <div class="author-banner">
+      <img src="me.jpg" alt="Manish Kumar - Java Full Stack Developer & Microservices Architect">
+      <div>
+        <h4 style="margin: 0 0 6px; color: #fff; font-size: 1.15rem;">Written by Manish Kumar</h4>
+        <p style="margin: 0; color: #a0a0b8; font-size: 0.95rem;">
+          Java Full Stack Developer &amp; DevOps Engineer from Ghaziabad, UP. Specializing in Spring Boot microservices, React JS, MySQL, and Docker container orchestration.
+        </p>
+        <div style="margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="index.html" class="btn btn-primary" style="font-size: 0.85rem; padding: 8px 18px;">Developer Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="java-programs-library.html" class="btn btn-secondary" style="font-size: 0.85rem; padding: 8px 18px;">50+ Java Code Snippets <i class="fa-solid fa-code"></i></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer style="margin-top: 60px;">
+    <div class="footer-content">
+      <div class="footer-text">&copy; 2026 <strong>Manish Kumar</strong>. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

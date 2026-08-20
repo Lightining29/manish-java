@@ -1,0 +1,255 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docker &amp; Kubernetes DevOps Deployment Guide (2026) | Manish Kumar</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Master Docker containerization and Kubernetes cluster deployment. Step-by-step DevOps guide covering Dockerfile, kubectl, CI/CD pipelines, and AWS EKS by Manish Kumar.">
+  <meta name="keywords" content="docker kubernetes tutorial, dockerfile best practices, kubectl commands guide, devops kubernetes deployment, aws eks tutorial, manish kumar devops engineer">
+  <meta name="author" content="Manish Kumar">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <!-- Search Engine Verification -->
+  <meta name="google-site-verification" content="lgji_Ykp2ayvq9uxiQMLZUhdX9gpNxMku6K_6NQhhkA">
+  <meta name="msvalidate.01" content="889950D3507B5F364272A693096B86E5">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html">
+
+  <!-- Hreflang Tags -->
+  <link rel="alternate" hreflang="en" href="https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html">
+
+  <!-- OpenGraph Meta Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Docker &amp; Kubernetes DevOps Deployment Guide (2026)">
+  <meta property="og:description" content="Complete hands-on DevOps guide to Docker containerization and Kubernetes orchestration.">
+  <meta property="og:url" content="https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html">
+  <meta property="og:site_name" content="Manish Kumar Developer Portfolio & Tech Blog">
+  <meta property="og:image" content="https://manish-javadeveloper.netlify.app/me.jpg">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Docker &amp; Kubernetes DevOps Guide">
+  <meta name="twitter:description" content="Containerization &amp; Kubernetes Orchestration Tutorial by Manish Kumar.">
+  <meta name="twitter:image" content="https://manish-javadeveloper.netlify.app/me.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD Structured Data (TechArticle + HowTo + FAQPage + Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html#article",
+        "headline": "Docker & Kubernetes DevOps Deployment Guide (2026)",
+        "description": "Comprehensive tutorial on Docker containerization, multi-stage builds, and Kubernetes orchestration.",
+        "url": "https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html",
+        "author": {
+          "@type": "Person",
+          "@id": "https://manish-javadeveloper.netlify.app/#person",
+          "name": "Manish Kumar",
+          "jobTitle": "DevOps Engineer & AWS Architect",
+          "url": "https://manish-javadeveloper.netlify.app/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Manish Kumar"
+        },
+        "datePublished": "2026-07-27",
+        "dateModified": "2026-07-27"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between Docker and Kubernetes?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Docker is a containerization engine used to package applications with their dependencies, while Kubernetes is a container orchestration platform that manages, scales, and automates container deployments across cluster nodes." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a Kubernetes Pod?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A Pod is the smallest deployable unit in Kubernetes that encapsulates one or more containers sharing storage and network resources." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body { background: #08080a; color: #fff; font-family: 'Outfit', sans-serif; margin: 0; padding: 0; line-height: 1.8; }
+    .article-hero { background: linear-gradient(135deg, #0d0d11 0%, #064e3b 100%); padding: 130px 40px 60px; text-align: center; border-bottom: 2px solid #10b981; }
+    .article-hero h1 { font-size: 2.7rem; margin-bottom: 16px; background: linear-gradient(135deg, #10b981, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .article-hero p { color: #cbd5e1; font-size: 1.15rem; max-width: 780px; margin: 0 auto 24px; }
+    .article-content { max-width: 880px; margin: 50px auto; padding: 0 30px; }
+    .code-block { background: #09090d; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 20px; font-family: monospace; font-size: 0.9rem; color: #34d399; overflow-x: auto; margin: 20px 0; white-space: pre; }
+    .concept-card { background: #111118; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 28px; margin-bottom: 30px; border-left: 4px solid #10b981; }
+    .concept-card h3 { color: #34d399; margin-top: 0; font-size: 1.3rem; }
+    .faq-box { background: #161622; border-radius: 16px; padding: 30px; margin-top: 50px; border: 1px solid rgba(16,185,129,0.3); }
+    .author-banner { display: flex; align-items: center; gap: 20px; background: rgba(27,27,34,0.9); border: 1px solid rgba(16,185,129,0.3); border-radius: 20px; padding: 24px 30px; margin-top: 50px; }
+    .author-banner img { width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 2px solid #10b981; }
+  </style>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">MANISH<span> KUMAR</span></a>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="blog-devops.html" class="nav-link">DevOps Blog</a></li>
+          <li><a href="blog-docker-kubernetes-guide.html" class="nav-link active">Docker &amp; K8s</a></li>
+          <li><a href="blog-spring-boot-microservices.html" class="nav-link">Microservices</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="index.html" class="btn btn-primary nav-btn"><i class="fa-solid fa-user"></i> Developer Portfolio</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="article-hero">
+    <span class="section-tag" style="background: rgba(16,185,129,0.15); color: #10b981; padding: 6px 16px; border-radius: 20px; font-weight: 700; font-size: 0.85rem;">🐳 Containerization &amp; DevOps 2026</span>
+    <h1>Docker &amp; Kubernetes Deployment Guide</h1>
+    <p>Learn how to containerize applications using Docker multi-stage builds and automate container orchestration at scale with Kubernetes clusters and kubectl commands.</p>
+  </div>
+
+  <main class="article-content">
+    <div class="concept-card">
+      <h3><i class="fa-brands fa-docker"></i> 1. Multi-Stage Dockerfile Best Practices</h3>
+      <p>
+        Building lightweight, production-ready Docker images requires <strong>Multi-Stage Builds</strong>. Separate your compilation stage (e.g. Maven/JDK) from the final minimal runtime image (e.g. JRE Alpine) to reduce image size from 800MB to under 150MB.
+      </p>
+      <div class="code-block">
+# Stage 1: Build Java Spring Boot Application
+FROM maven:3.9.6-eclipse-temurin-17 AS builder
+WORKDIR /app
+COPY pom.xml .
+COPY src ./src
+RUN mvn clean package -DskipTests
+
+# Stage 2: Production JRE Lightweight Image
+FROM eclipse-temurin:17-jre-alpine
+WORKDIR /app
+COPY --from=builder /app/target/*.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "app.jar"]
+      </div>
+    </div>
+
+    <h2 style="color: #fff; font-size: 1.8rem; margin: 40px 0 20px;"><i class="fa-solid fa-dharmachakra" style="color: #10b981;"></i> 2. Kubernetes Objects &amp; Cluster Architecture</h2>
+
+    <div class="concept-card">
+      <h3>A. Kubernetes Deployment Manifest (deployment.yaml)</h3>
+      <p>
+        A <strong>Deployment</strong> manages replica sets of identical Pods, automatically replacing failed containers and supporting zero-downtime rolling updates.
+      </p>
+      <div class="code-block">
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: spring-boot-app
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: spring-boot
+  template:
+    metadata:
+      labels:
+        app: spring-boot
+    spec:
+      containers:
+      - name: spring-boot
+        image: manishkumar/spring-boot-app:v1.0
+        ports:
+        - containerPort: 8080
+      </div>
+    </div>
+
+    <div class="concept-card">
+      <h3>B. Kubernetes Service &amp; LoadBalancer (service.yaml)</h3>
+      <p>
+        A <strong>Service</strong> provides a stable virtual IP address and DNS name to route network traffic to healthy Pods.
+      </p>
+      <div class="code-block">
+apiVersion: v1
+kind: Service
+metadata:
+  name: spring-boot-service
+spec:
+  type: LoadBalancer
+  ports:
+  - port: 80
+    targetPort: 8080
+  selector:
+    app: spring-boot
+      </div>
+    </div>
+
+    <div class="concept-card">
+      <h3>C. Essential kubectl Cheat Sheet</h3>
+      <div class="code-block">
+# Get Pods, Deployments & Services
+kubectl get pods -o wide
+kubectl get deployments
+kubectl get services
+
+# View Container Logs & Describe Pod Details
+kubectl logs -f <pod-name>
+kubectl describe pod <pod-name>
+
+# Scale Deployment Replicas
+kubectl scale deployment spring-boot-app --replicas=5
+      </div>
+    </div>
+
+    <!-- FAQ Box -->
+    <div class="faq-box">
+      <h2 style="color: #10b981; margin-top: 0; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 12px;"><i class="fa-solid fa-circle-question"></i> Kubernetes FAQ</h2>
+      <p style="color: #34d399; font-weight: 600; margin-bottom: 4px;">Q1. How does Kubernetes achieve high availability?</p>
+      <p style="color: #cbd5e1; margin-bottom: 20px;">Kubernetes monitors container health using Liveness and Readiness probes, automatically restarting crashed containers and rescheduling Pods across available worker nodes.</p>
+
+      <p style="color: #34d399; font-weight: 600; margin-bottom: 4px;">Q2. What is AWS EKS?</p>
+      <p style="color: #cbd5e1; margin-bottom: 0;">AWS Elastic Kubernetes Service (EKS) is a managed Kubernetes service that handles control plane management, master node backups, and security patching automatically.</p>
+    </div>
+
+    <!-- Author Banner -->
+    <div class="author-banner">
+      <img src="me.jpg" alt="Manish Kumar - DevOps Engineer & AWS Architect">
+      <div>
+        <h4 style="margin: 0 0 6px; color: #fff; font-size: 1.15rem;">Written by Manish Kumar</h4>
+        <p style="margin: 0; color: #a0a0b8; font-size: 0.95rem;">
+          DevOps Engineer &amp; AWS Solution Architect based in Ghaziabad, UP. Specialized in Linux server administration, Docker CI/CD pipelines, Jenkins automation, and Kubernetes orchestration.
+        </p>
+        <div style="margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="index.html" class="btn btn-primary" style="font-size: 0.85rem; padding: 8px 18px;">Developer Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="blog-devops.html" class="btn btn-secondary" style="font-size: 0.85rem; padding: 8px 18px;">DevOps Blog <i class="fa-solid fa-cloud"></i></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer style="margin-top: 60px;">
+    <div class="footer-content">
+      <div class="footer-text">&copy; 2026 <strong>Manish Kumar</strong>. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

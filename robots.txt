@@ -1,0 +1,97 @@
+# ==============================================================================
+# robots.txt — Manish Kumar | Java Full Stack Developer & AWS DevOps Portfolio
+# Target: https://manish-javadeveloper.netlify.app/
+# ==============================================================================
+
+# Global Rules for All Crawlers
+User-agent: *
+Allow: /
+Disallow: /.netlify/
+Disallow: /node_modules/
+
+# ------------------------------------------------------------------------------
+# Google Search Engine Crawlers
+# ------------------------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.webp
+Allow: /*.svg
+Allow: /*.ico
+
+User-agent: Googlebot-Mobile
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+# ------------------------------------------------------------------------------
+# Microsoft Bing Crawlers
+# ------------------------------------------------------------------------------
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: msnbot
+Allow: /
+
+User-agent: msnbot-media
+Allow: /
+
+# ------------------------------------------------------------------------------
+# Other Search Engines
+# ------------------------------------------------------------------------------
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Baiduspider
+Allow: /
+
+# ------------------------------------------------------------------------------
+# Social Media & Meta Preview Crawlers
+# ------------------------------------------------------------------------------
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
+# ------------------------------------------------------------------------------
+# XML & Text Sitemaps Declaration
+# ------------------------------------------------------------------------------
+Sitemap: https://manish-javadeveloper.netlify.app/sitemap.xml
+Sitemap: https://manish-javadeveloper.netlify.app/sitemap.txt
+
+# ------------------------------------------------------------------------------
+# Host Declaration
+# ------------------------------------------------------------------------------
+Host: https://manish-javadeveloper.netlify.app

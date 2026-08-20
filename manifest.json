@@ -1,0 +1,42 @@
+﻿{
+  "name": "Manish Kumar | Best Java Full Stack Developer & DevOps AWS Specialist",
+  "short_name": "Manish Kumar",
+  "description": "Official Portfolio of Manish Kumar, Top-Ranked Java Full Stack Developer, Spring Boot Microservices Specialist & AWS DevOps Engineer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "manish1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "manish1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "developer", "technology", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Java Programs Library",
+      "url": "/java-programs-library.html",
+      "description": "Explore 50+ Java Full Stack Coding Programs and Algorithms"
+    },
+    {
+      "name": "Projects Portfolio",
+      "url": "/#projects",
+      "description": "View Enterprise Client Projects"
+    },
+    {
+      "name": "Contact Manish Kumar",
+      "url": "/#contact",
+      "description": "Hire Manish Kumar for Java Developer & DevOps Roles"
+    }
+  ]
+}
