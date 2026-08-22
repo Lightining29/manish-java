@@ -5,56 +5,56 @@
 
   <!-- MAIN HOMEPAGE & PORTFOLIO -->
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/</loc>
+    <loc>https://manish-javafullstack.netlify.app/</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/manish1.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/manish1.png</image:loc>
       <image:title>Manish Kumar | Best Java Full Stack Developer &amp; AWS DevOps Engineer</image:title>
       <image:caption>Official portrait of Manish Kumar, Senior Java Full Stack Developer and AWS Solutions Architect</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/afsha.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/afsha.png</image:loc>
       <image:title>Afsha Enterprises — Java Full Stack E-Commerce Platform</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/programmingwala.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/programmingwala.png</image:loc>
       <image:title>ProgrammingWala — Developer Learning Platform</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/rancomtechnologies.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/rancomtechnologies.png</image:loc>
       <image:title>Rancom Technologies — Enterprise Cloud Infrastructure</image:title>
     </image:image>
   </url>
 
   <!-- JAVA PROGRAMS & CODING LIBRARY -->
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/java-programs-library.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/java-programs-library.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.98</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/java-programs-string-array.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/java-programs-string-array.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/java-programs-dsa-algorithms.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/java-programs-dsa-algorithms.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/java-programs-oops-design.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/java-programs-oops-design.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/java-programs-spring-boot.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/java-programs-spring-boot.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -62,69 +62,69 @@
 
   <!-- PROJECT CASE STUDY BLOGS -->
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/project-afsha-enterprises.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/project-afsha-enterprises.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/afsha.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/afsha.png</image:loc>
       <image:title>Afsha Enterprises Project Case Study</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/project-programmingwala.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/project-programmingwala.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/programmingwala.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/programmingwala.png</image:loc>
       <image:title>ProgrammingWala Project Case Study</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/project-rancom-technologies.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/project-rancom-technologies.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://manish-javadeveloper.netlify.app/rancomtechnologies.png</image:loc>
+      <image:loc>https://manish-javafullstack.netlify.app/rancomtechnologies.png</image:loc>
       <image:title>Rancom Technologies Project Case Study</image:title>
     </image:image>
   </url>
 
   <!-- TECHNICAL BLOGS & GUIDES -->
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/blog-spring-boot-microservices.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/blog-spring-boot-microservices.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.96</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/blog-docker-kubernetes-guide.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/blog-docker-kubernetes-guide.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.96</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/blog-devops.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/blog-devops.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/blog-java-fullstack.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/blog-java-fullstack.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/blog-resume-building-guide.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/blog-resume-building-guide.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.96</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/blog-instagram-account.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/blog-instagram-account.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.96</priority>
@@ -132,25 +132,25 @@
 
   <!-- TARGETED SEO LANDING PAGES -->
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/java-full-stack-developer.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/java-full-stack-developer.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/devops-engineer.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/devops-engineer.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/aws-solution-architect.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/aws-solution-architect.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://manish-javadeveloper.netlify.app/linux-admin.html</loc>
+    <loc>https://manish-javafullstack.netlify.app/linux-admin.html</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
