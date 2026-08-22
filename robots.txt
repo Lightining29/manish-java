@@ -1,6 +1,6 @@
 # ==============================================================================
 # robots.txt — Manish Kumar | Java Full Stack Developer & AWS DevOps Portfolio
-# Target: https://manish-java-developer.vercel.app/
+# Target: https://manish-javadeveloper.netlify.app/
 # ==============================================================================
 
 # Global Rules for All Crawlers
@@ -88,10 +88,10 @@ Allow: /
 # ------------------------------------------------------------------------------
 # XML & Text Sitemaps Declaration
 # ------------------------------------------------------------------------------
-Sitemap: https://manish-java-developer.vercel.app/sitemap.xml
-Sitemap: https://manish-java-developer.vercel.app/sitemap.txt
+Sitemap: https://manish-javadeveloper.netlify.app/sitemap.xml
+Sitemap: https://manish-javadeveloper.netlify.app/sitemap.txt
 
 # ------------------------------------------------------------------------------
 # Host Declaration
 # ------------------------------------------------------------------------------
-Host: https://manish-java-developer.vercel.app
+Host: https://manish-javadeveloper.netlify.app
