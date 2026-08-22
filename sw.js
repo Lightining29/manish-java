@@ -1,4 +1,4 @@
-﻿// Service Worker for Manish Kumar Developer Portfolio
+// Service Worker for Manish Kumar Developer Portfolio
 const CACHE_NAME = 'manish-kumar-cache-v1';
 const ASSETS_TO_CACHE = [
   '/',
